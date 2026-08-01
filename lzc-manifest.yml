@@ -16,7 +16,7 @@ application:
     timeout: 5s
 services:
   penpot-frontend:
-    image: registry.cn-shanghai.aliyuncs.com/wtjking/penpot-frontend:2.16.2
+    image: registry.cn-shanghai.aliyuncs.com/wtjking/penpot-frontend:2.17.0
     entrypoint: /bin/sh /lzcapp/pkg/content/frontend-entrypoint.sh
     command: nginx -g 'daemon off;'
     binds:
@@ -34,7 +34,7 @@ services:
       timeout: 5s
       start_period: 120s
   penpot-backend:
-    image: registry.cn-shanghai.aliyuncs.com/wtjking/penpot-backend:2.16.2
+    image: registry.cn-shanghai.aliyuncs.com/wtjking/penpot-backend:2.17.0
     command: /bin/bash /lzcapp/pkg/content/backend-entrypoint.sh
     environment:
       - PENPOT_FLAGS=enable-smtp enable-prepl-server enable-mcp disable-secure-session-cookies
@@ -75,7 +75,7 @@ services:
       timeout: 5s
       start_period: 120s
   penpot-exporter:
-    image: registry.cn-shanghai.aliyuncs.com/wtjking/penpot-exporter:2.16.2
+    image: registry.cn-shanghai.aliyuncs.com/wtjking/penpot-exporter:2.17.0
     environment:
       - PENPOT_PUBLIC_URI=http://penpot-frontend:8080
       - PENPOT_SECRET_KEY=penpot-lazycat-secret-key-change-in-production

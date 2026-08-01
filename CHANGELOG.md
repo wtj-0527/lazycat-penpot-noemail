@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.08.01
+
+### 上游同步
+- 已通过官方 Git tag、GitHub Release 与 Docker Hub 三镜像校验，将 Penpot 上游运行时升级至 `2.17.0`。
+- `penpot-frontend`、`penpot-backend`、`penpot-exporter` 运行时镜像均更新为对应 ACR 镜像。
+
 ## 2026.07.19
 
 ### 上游同步
